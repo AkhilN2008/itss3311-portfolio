@@ -31,7 +31,7 @@ Validation checks formats, not whether an email exists. The name pattern also ac
 
 Screenshot of the actual captured Python execution output, displayed in a browser for readability; test inputs are labeled above each run.
 
-![Actual A6 execution showing invalid fields, creation, saving, and a second-run load](screenshot.png)
+![Actual A6 execution showing invalid fields, creation, saving, and a second-run load](screenshot2.png)
 
 ## Career Map discussion
 
