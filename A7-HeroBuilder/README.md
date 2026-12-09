@@ -36,7 +36,7 @@ The program handles these tested cases; it is not a guarantee against every poss
 
 Screenshot of the actual captured Python execution output, displayed in a browser for readability; test inputs are labeled above each run.
 
-![Actual A7 execution showing passing tests, invalid input recovery, battle output, and zero rounds](screenshot.png)
+![Actual A7 execution showing passing tests, invalid input recovery, battle output, and zero rounds](screenshot3.png)
 
 ## Career Map discussion
 
